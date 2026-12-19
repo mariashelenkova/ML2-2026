@@ -28,7 +28,7 @@
 ## 2. Датасет
 
 Источник исходного набора данных:  
-https://www.kaggle.com/datasets/tan5577/coffee-sales-csv
+https://www.kaggle.com/datasets/ihelon/coffee-sales?resource=download
 
 В работе используется обновлённый файл `index_1.csv`.
 
